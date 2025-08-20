@@ -253,5 +253,4 @@ WHERE in_maintenance = TRUE;
 * **Pastas**: `data/` (telemetria/manutenção), `keys/` (SA), `dags/` (código), `logs/`.
 
 > Qualquer ajuste (logo do cliente, KPIs específicos, métricas adicionais) posso incluir aqui rapidamente.
-#   c a s e _ T e l e m e t r i a - I n d u s t r i a l  
- 
+#
