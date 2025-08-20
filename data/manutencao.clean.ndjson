@@ -1,0 +1,5 @@
+{"maintenance_id": "{sensor_id: GNR_005_VIB", "equipment_id": "equipment_id: GENERATOR_C", "start_ts": "timestamp: 2024-05-25T10:30:01.456Z", "end_ts": "value: 0.05", "type": "unit: g}", "notes": null}
+{"maintenance_id": "{sensor_id: TBN_001_PRS", "equipment_id": "equipment_id: TURBINE_A", "start_ts": "timestamp: 2024-05-25T10:30:02.789Z", "end_ts": "value: 1.2", "type": "unit: Bar}", "notes": null}
+{"maintenance_id": "{sensor_id: TBN_001_TMP", "equipment_id": "equipment_id: TURBINE_A", "start_ts": "timestamp: 2024-05-25T10:31:00.000Z", "end_ts": "value: 151.2", "type": "unit: Celsius}", "notes": null}
+{"maintenance_id": "{sensor_id: INVALID_SENSOR", "equipment_id": "equipment_id: TURBINE_X", "start_ts": "timestamp: 2024-05-25T10:32:00.000Z", "end_ts": "value: null", "type": "unit: N/A}", "notes": null}
+{"maintenance_id": "{sensor_id: GNR_005_VIB", "equipment_id": "equipment_id: GENERATOR_C", "start_ts": "timestamp: 2024-05-26T10:30:00.000Z", "end_ts": "value: 0.06", "type": "unit: g}", "notes": null}
